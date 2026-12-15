@@ -1,0 +1,6 @@
+Portions of the tool contract, prompt text, and host interface patterns are
+adapted from DeepSeek Harness (https://github.com/deepseek-ai/deepseek-harness),
+licensed under the MIT License, Copyright (c) 2026 DeepSeek.
+
+The bundled Niubash runtime in vendor/ is distributed under the MIT License;
+see vendor/NIUBASH-LICENSE.

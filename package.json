@@ -1,0 +1,60 @@
+{
+  "name": "dsh-niub",
+  "type": "module",
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.15.1",
+  "description": "Hide Windows pwsh and add a native Niubash bash tool to DeepSeek Harness",
+  "author": "Hairy <wwu710632@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/hairyf/dsh-niub#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hairyf/dsh-niub.git"
+  },
+  "bugs": "https://github.com/hairyf/dsh-niub/issues",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "bash",
+    "niubash",
+    "windows"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": "./dist/index.js",
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "cordis.patch.yml",
+    "dist",
+    "vendor"
+  ],
+  "dsh": {
+    "bundle": {
+      "platforms": [
+        "win32"
+      ],
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "typecheck": "tsc",
+    "prepack": "node -e \"const fs=require('node:fs');for(const n of fs.readdirSync('vendor'))if(!['niu.exe','winuxcmd.tar.gz','NIUBASH-LICENSE'].includes(n))fs.rmSync('vendor/'+n,{recursive:true,force:true})\" && pnpm run build",
+    "test": "pnpm run build && vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "tsdown": "^0.22.12",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.12"
+  }
+}

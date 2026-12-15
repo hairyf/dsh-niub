@@ -1,0 +1,7 @@
+node_modules
+*.tgz
+coverage
+.temp
+
+# Expanded at runtime from vendor/winuxcmd.tar.gz.
+vendor/winuxcmd/
