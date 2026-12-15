@@ -49,10 +49,12 @@
     "dev": "tsdown --watch",
     "typecheck": "tsc",
     "prepack": "node -e \"const fs=require('node:fs');for(const n of fs.readdirSync('vendor'))if(!['niu.exe','winuxcmd.tar.gz','NIUBASH-LICENSE'].includes(n))fs.rmSync('vendor/'+n,{recursive:true,force:true})\" && pnpm run build",
+    "release": "bumpp",
     "test": "pnpm run build && vitest run"
   },
   "devDependencies": {
     "@types/node": "^26.1.1",
+    "bumpp": "^12.0.0",
     "tsdown": "^0.22.12",
     "typescript": "^6.0.3",
     "vitest": "^4.1.12"
