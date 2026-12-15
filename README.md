@@ -33,4 +33,4 @@ Restart DSH. Every preset hides `pwsh` and gets `bash` backed by the bundled Niu
 
 [MIT](./LICENSE)
 
-Thanks to [Niubash](https://github.com/unixwin/niubash), [dsh-niubash](https://github.com/DreamYuande/dsh-niubash), and [dsh-ops](https://github.com/T-Auto/dsh-ops).
+Thanks to [Niubash](https://github.com/unixwin/niubash).
