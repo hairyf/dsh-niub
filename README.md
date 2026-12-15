@@ -6,7 +6,7 @@ long time later...
 
 **F**k! My Data！**
 
-One wrong PowerShell line is enough. `dsh-niub` hides the preset `pwsh` tool in Windows DeepSeek Harness and replaces it with a native Niubash `bash` tool.
+One wrong PowerShell line is enough. `dsh-niub` hides the preset `pwsh` tool in Windows DeepSeek Harness and replaces it with a native `bash` tool.
 
 <h1 align='center'>
 <samp>dsh-niub</samp>
