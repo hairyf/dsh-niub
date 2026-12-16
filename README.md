@@ -4,7 +4,7 @@ $home='./temp/.dsh'; Remove-Item $home ...
 
 long time later...
 
-**F**k! My Data！**
+**F\*\*k! My Data！**
 
 One wrong PowerShell line is enough. `dsh-niub` hides the preset `pwsh` tool in Windows DeepSeek Harness and replaces it with a native `bash` tool.
 
