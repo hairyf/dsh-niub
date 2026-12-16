@@ -1,7 +1,7 @@
 {
   "name": "dsh-niub",
   "type": "module",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "packageManager": "pnpm@11.15.1",
   "description": "Hide Windows pwsh and add a native Niubash bash tool to DeepSeek Harness",
   "author": "Hairy <wwu710632@gmail.com>",
