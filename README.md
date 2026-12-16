@@ -13,7 +13,7 @@ One wrong PowerShell line is enough. `dsh-niub` hides the preset `pwsh` tool in 
 </h1>
 
 <p align='center'>
-  <samp>Just Bash, no Pwsh</samp>
+  <samp>Just Bash, no Pwsh, no any options</samp>
 <br>
 <br>
 <a href='https://www.npmjs.com/package/dsh-niub'>
